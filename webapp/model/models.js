@@ -20,10 +20,13 @@ sap.ui.define([
                 attendance: {
                     monthlyChangeReturns: [
                         { id: "MCR-001", employee: "A. Kumar", month: "Aug 2025", status: "Pending", submittedOn: "2025-09-01" },
-                        { id: "MCR-002", employee: "S. Singh", month: "Aug 2025", status: "Approved", submittedOn: "2025-08-30" }
+                        { id: "MCR-002", employee: "S. Singh", month: "Aug 2025", status: "Approved", submittedOn: "2025-08-30" },
+                        { id: "MCR-003", employee: "M. Rao", month: "Aug 2025", status: "Approved", submittedOn: "2025-08-12" },
+                        { id: "MCR-004", employee: "Venkat. Raju", month: "Aug 2025", status: "Pending", submittedOn: "2025-08-03" }
                     ],
                     supplementaryChangeReturns: [
-                        { id: "SCR-001", employee: "R. Sharma", type: "Address Update", status: "Pending", requestedOn: "2025-09-05" }
+                        { id: "SCR-001", employee: "R. Sharma", type: "Address Update", status: "Pending", requestedOn: "2025-09-05" },
+                        { id: "SCR-002", employee: "A. Khanna", type: "Address Update", status: "Pending", requestedOn: "2025-09-05" }
                     ]
                 },
                 lpc: {
@@ -43,7 +46,9 @@ sap.ui.define([
                 medCard: {
                     cards: [
                         { id: "MC-001", employee: "A. Kumar", cardNo: "MC12345", status: "Active", issuedOn: "2024-01-01" },
-                        { id: "MC-002", employee: "S. Rao", cardNo: "MC12346", status: "Expired", issuedOn: "2020-05-10" }
+                        { id: "MC-002", employee: "S. Rao", cardNo: "MC12346", status: "Expired", issuedOn: "2020-05-10" },
+                        { id: "MC-003", employee: "AR. Rao", cardNo: "MC12347", status: "Active", issuedOn: "2024-06-10" },
+                        { id: "MC-004", employee: "M. Mendiratta", cardNo: "MC12348", status: "Active", issuedOn: "2020-06-11" }
                     ]
                 },
                 aar: {
@@ -54,7 +59,8 @@ sap.ui.define([
                 },
                 compassionate: {
                     proposals: [
-                        { id: "CP-001", candidate: "R. Kumar", relation: "Spouse", status: "Recommended", appliedOn: "2025-07-10" }
+                        { id: "CP-001", candidate: "R. Khanna", relation: "Spouse", status: "Recommended", appliedOn: "2025-07-10" },
+                        { id: "CP-002", candidate: "V. Deshmukh", relation: "Father", status: "Recommended", appliedOn: "2025-07-10" }
                     ]
                 }
             };
