@@ -1,0 +1,43 @@
+<mvc:View
+    controllerName="emp.srv.employerservices.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt">
+
+    <tnt:ToolPage id="toolPage" sideExpanded="true">
+
+        <!-- Top header bar -->
+        <tnt:header>
+            <tnt:ToolHeader>
+                <!-- Sidebar toggle button -->
+                <Button icon="sap-icon://menu2"
+                        press="onSideMenuToggle"
+                        tooltip="Toggle Sidebar"/>
+                <ToolbarSpacer/>
+                <Title text="Employer Services" level="H2"/>
+            </tnt:ToolHeader>
+        </tnt:header>
+
+        <!-- Left side menu -->
+        <tnt:sideContent>
+            <tnt:SideNavigation id="sideNav">
+                <tnt:NavigationList id="sideNavigation" itemSelect="onItemSelect">
+                    <tnt:NavigationListItem text="Home" key="home" icon="sap-icon://home"/>
+                    <tnt:NavigationListItem text="Attendance" key="attendance" icon="sap-icon://calendar"/>
+                    <tnt:NavigationListItem text="LPC" key="lpc" icon="sap-icon://document"/>
+                    <tnt:NavigationListItem text="AGI" key="agi" icon="sap-icon://card"/>
+                    <!-- <tnt:NavigationListItem text="Med Card" key="medcard" icon="sap-icon://medical"/> -->
+                    <tnt:NavigationListItem text="Med Card" key="medcard" icon="sap-icon://stethoscope"/>
+                    <tnt:NavigationListItem text="AAR" key="aar" icon="sap-icon://activity-items"/>
+                    <tnt:NavigationListItem text="Compassionate" key="compassionate" icon="sap-icon://heart"/>
+                </tnt:NavigationList>
+            </tnt:SideNavigation>
+        </tnt:sideContent>
+
+        <!-- Right side content -->
+        <tnt:mainContents>
+            <NavContainer id="mainContent"/>
+        </tnt:mainContents>
+
+    </tnt:ToolPage>
+</mvc:View>

@@ -1,0 +1,61 @@
+<mvc:View xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+    controllerName="emp.srv.employerservices.controller.Attendance"
+    displayBlock="true">
+    <Page title="Attendance">
+        <content>
+            <VBox class="sapUiSmallMargin">
+
+                <!-- Monthly Change Return Section -->
+                <Panel headerText="Monthly Change Return" expandable="true" expanded="true">
+                    <Table id="tblMonthly" inset="false" items="{mock>/attendance/monthlyChangeReturns}">
+                        <columns>
+                            <Column><Text text="ID"/></Column>
+                            <Column><Text text="Employee"/></Column>
+                            <Column><Text text="Month"/></Column>
+                            <Column><Text text="Status"/></Column>
+                            <Column><Text text="Submitted On"/></Column>
+                        </columns>
+                        <items>
+                            <ColumnListItem>
+                                <cells>
+                                    <Text text="{mock>id}"/>
+                                    <Text text="{mock>employee}"/>
+                                    <Text text="{mock>month}"/>
+                                    <ObjectStatus text="{mock>status}"/>
+                                    <Text text="{mock>submittedOn}"/>
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+                    </Table>
+                </Panel>
+
+                <!-- Separation with margin -->
+                <Panel headerText="Supplementary Change Return" 
+                       expandable="true" expanded="true"
+                       class="sapUiMediumMarginTop">
+                    <Table id="tblSupplementary" items="{mock>/attendance/supplementaryChangeReturns}">
+                        <columns>
+                            <Column><Text text="ID"/></Column>
+                            <Column><Text text="Employee"/></Column>
+                            <Column><Text text="Type"/></Column>
+                            <Column><Text text="Status"/></Column>
+                            <Column><Text text="Requested On"/></Column>
+                        </columns>
+                        <items>
+                            <ColumnListItem>
+                                <cells>
+                                    <Text text="{mock>id}"/>
+                                    <Text text="{mock>employee}"/>
+                                    <Text text="{mock>type}"/>
+                                    <ObjectStatus text="{mock>status}"/>
+                                    <Text text="{mock>requestedOn}"/>
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+                    </Table>
+                </Panel>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
