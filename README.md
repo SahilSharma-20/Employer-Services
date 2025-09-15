@@ -1,4 +1,8 @@
-## Application Details
+## Employee Services Prototype
+
+<img width="1366" height="601" alt="image" src="https://github.com/user-attachments/assets/d476ce60-90c7-4c44-85bc-5b14e2983389" />
+<img width="1366" height="621" alt="image" src="https://github.com/user-attachments/assets/81f1094f-a340-4e53-9110-2b012d31f561" />
+
 |               |
 | ------------- |
 |**Generation Date and Time**<br>Fri Sep 12 2025 11:09:52 GMT+0000 (Coordinated Universal Time)|
