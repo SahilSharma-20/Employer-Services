@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/mvc/Controller","sap/m/MessageToast"],function(e,r){"use strict";return e.extend("emp.srv.employerservices.controller.MedCard",{onInit:function(){},onRequestCard:function(){r.show("Request for new medical card created (mock).")}})});
+//# sourceMappingURL=MedCard.controller.js.map

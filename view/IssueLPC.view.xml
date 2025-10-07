@@ -1,0 +1,31 @@
+<mvc:View xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+    controllerName="emp.srv.employerservices.controller.IssueLPC"
+    displayBlock="true">
+    <Page title="Issue of LPC / Certificates">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Title text="Requests" level="H3"/>
+                <Table items="{mock>/lpc/requests}">
+                    <columns>
+                        <Column><Text text="ID"/></Column>
+                        <Column><Text text="Employee"/></Column>
+                        <Column><Text text="Type"/></Column>
+                        <Column><Text text="Status"/></Column>
+                        <Column><Text text="Requested/Issued On"/></Column>
+                    </columns>
+                    <items>
+                        <ColumnListItem>
+                            <cells>
+                                <Text text="{mock>id}"/>
+                                <Text text="{mock>employee}"/>
+                                <Text text="{mock>type}"/>
+                                <ObjectStatus text="{mock>status}"/>
+                                <Text text="{mock>issuedOn}{mock>requestedOn}"/>
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+                </Table>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

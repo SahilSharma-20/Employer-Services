@@ -1,0 +1,31 @@
+<mvc:View xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+    controllerName="emp.srv.employerservices.controller.AAR"
+    displayBlock="true">
+    <Page title="Annual Appraisal Report (AAR)">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Title text="Reports" level="H3"/>
+                <Table items="{mock>/aar/reports}">
+                    <columns>
+                        <Column><Text text="ID"/></Column>
+                        <Column><Text text="Employee"/></Column>
+                        <Column><Text text="Year"/></Column>
+                        <Column><Text text="Type"/></Column>
+                        <Column><Text text="Status"/></Column>
+                    </columns>
+                    <items>
+                        <ColumnListItem>
+                            <cells>
+                                <Text text="{mock>id}"/>
+                                <Text text="{mock>employee}"/>
+                                <Text text="{mock>year}"/>
+                                <Text text="{mock>type}"/>
+                                <ObjectStatus text="{mock>status}"/>
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+                </Table>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

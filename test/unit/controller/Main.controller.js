@@ -1,0 +1,2 @@
+sap.ui.define(["emp/srv/employerservices/controller/Main.controller"],function(e){"use strict";QUnit.module("Main Controller");QUnit.test("I should test the Main controller",function(n){var t=new e;t.onInit();n.ok(t)})});
+//# sourceMappingURL=Main.controller.js.map

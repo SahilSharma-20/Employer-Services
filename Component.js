@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/UIComponent","emp/srv/employerservices/model/models"],function(e,t){"use strict";return e.extend("emp.srv.employerservices.Component",{metadata:{manifest:"json",interfaces:["sap.ui.core.IAsyncContentCreation"]},init:function(){e.prototype.init.apply(this,arguments);this.setModel(t.createDeviceModel(),"device");this.setModel(t.createMockModel(),"mock");this.getRouter().initialize()}})});
+//# sourceMappingURL=Component.js.map

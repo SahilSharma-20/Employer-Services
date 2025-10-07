@@ -1,0 +1,25 @@
+<mvc:View xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+    controllerName="emp.srv.employerservices.controller.MedCard"
+    displayBlock="true">
+    <Page title="Medical Credit Card">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Title text="Medical Credit Cards" level="H3"/>
+                <List items="{mock>/medCard/cards}">
+                    <items>
+                        <CustomListItem>
+                            <HBox justifyContent="SpaceBetween">
+                                <VBox>
+                                    <Title level="H4" text="{mock>employee}"/>
+                                    <Text text="Card: {mock>cardNo}"/>
+                                </VBox>
+                                <ObjectStatus text="{mock>status}"/>
+                            </HBox>
+                        </CustomListItem>
+                    </items>
+                </List>
+                <Button text="Request New Card" type="Emphasized" press=".onRequestCard"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

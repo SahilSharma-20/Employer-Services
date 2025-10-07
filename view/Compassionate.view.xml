@@ -1,0 +1,31 @@
+<mvc:View xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+    controllerName="emp.srv.employerservices.controller.Compassionate"
+    displayBlock="true">
+    <Page title="Compassionate Job Proposals">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Title text="Compassionate Job Proposals" level="H3"/>
+                <Table items="{mock>/compassionate/proposals}">
+                    <columns>
+                        <Column><Text text="ID"/></Column>
+                        <Column><Text text="Candidate"/></Column>
+                        <Column><Text text="Relation"/></Column>
+                        <Column><Text text="Applied On"/></Column>
+                        <Column><Text text="Status"/></Column>
+                    </columns>
+                    <items>
+                        <ColumnListItem>
+                            <cells>
+                                <Text text="{mock>id}"/>
+                                <Text text="{mock>candidate}"/>
+                                <Text text="{mock>relation}"/>
+                                <Text text="{mock>appliedOn}"/>
+                                <ObjectStatus text="{mock>status}"/>
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+                </Table>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

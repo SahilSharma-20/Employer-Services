@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/mvc/Controller"],function(e){"use strict";return e.extend("emp.srv.employerservices.controller.Main",{onInit:function(){this.oRouter=this.getOwnerComponent().getRouter();this.oRouter.navTo("home")},onItemSelect:function(e){var t=e.getParameter("item").getKey();if(t){this.oRouter.navTo(t)}},onSideMenuToggle:function(){var e=this.byId("toolPage");e.setSideExpanded(!e.getSideExpanded())}})});
+//# sourceMappingURL=Main.controller.js.map
